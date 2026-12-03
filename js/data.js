@@ -32,7 +32,7 @@ const PRODUCTS = [
   { id:"viseira-branca", cat:"acessorios", sub:"Óculos e viseiras", brand:"Velforce", name:"Viseira Esportiva Branca", price:59.90, old:79.90, n:4, gender:"Unissex", rating:4.6, reviews:23, sizes:["Único"], color:"Branco", novo:true },
   { id:"oculos-rosa", cat:"acessorios", sub:"Óculos e viseiras", brand:"Velforce", name:"Óculos Shield Rosa Choque", price:99.90, old:149.90, n:4, gender:"Unissex", rating:4.8, reviews:41, sizes:["Único"], color:"Rosa", novo:true },
   // TÊNIS E CALÇADOS
-  { id:"tenis-lightning", cat:"calcados", sub:"Tênis", brand:"Velforce", name:"Tênis Lightning White/Orange", price:299.90, old:399.90, n:4, gender:"Unissex", rating:4.9, reviews:34, sizes:["38","39","40","41","42","43","44"], color:"Branco e laranja", novo:true },
+  { id:"tenis-lightning-1", cat:"calcados", sub:"Tênis", brand:"Velforce", name:"Tênis Lightning White/Orange", price:299.90, old:399.90, n:4, gender:"Unissex", rating:4.9, reviews:34, sizes:["38","39","40","41","42","43","44"], color:"Branco e laranja", novo:true },
   { id:"tenis-airmax", cat:"calcados", sub:"Tênis", brand:"Nike", name:"Nike Air Max Branco/Preto", price:449.90, old:599.90, n:4, gender:"Unissex", rating:4.8, reviews:89, sizes:["38","39","40","41","42","43","44"], color:"Branco e preto" },
   { id:"tenis-vans", cat:"calcados", sub:"Tênis", brand:"Vans", name:"Vans Old Skool Preto", price:349.90, old:449.90, n:5, gender:"Unissex", rating:4.9, reviews:112, sizes:["36","37","38","39","40","41","42","43"], color:"Preto e branco" },
   { id:"tenis-beige", cat:"calcados", sub:"Tênis", brand:"Nike", name:"Nike Air Max Bege Nude", price:429.90, old:569.90, n:3, gender:"Unissex", rating:4.7, reviews:56, sizes:["36","37","38","39","40","41","42"], color:"Bege" },
